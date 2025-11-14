@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Lakamthoti Spandana — Portfolio</title>
+  <style>
+    :root{
+      --bg:#071027;
+      --card:#0b1220;
+      --accent-1:#7c5cff;
+      --accent-2:#4dd0e1;
+      --muted:#98a0b3;
+      --glass: rgba(255,255,255,0.03);
+      --radius:14px;
+      --gap:18px;
+      --transition:260ms cubic-bezier(.2,.9,.2,1);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;}
+    body{margin:0;background:linear-gradient(180deg,var(--bg),#0f1724);color:#e7eef8;-webkit-font-smoothing:antialiased;line-height:1.45;padding:28px}
+    .wrap{max-width:1000px;margin:0 auto}
+
+    header{display:flex;align-items:center;justify-content:center;flex-direction:column;gap:6px;padding-top:24px;margin-bottom:32px;}
+    .brand{display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center;}
+    .logo{width:56px;height:56px;border-radius:12px;background:linear-gradient(135deg,var(--accent-1),var(--accent-2));display:grid;place-items:center;font-weight:800;color:#041022}
+    nav{display:flex;gap:12px}
+    nav a{color:var(--muted);text-decoration:none;padding:8px 10px;border-radius:10px;font-weight:600;transition:color var(--transition),transform var(--transition)}
+    nav a:hover{color:var(--accent-1);transform:translateY(-3px)}
+
+    .hero{display:grid;grid-template-columns:1fr 300px;gap:18px;background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:22px;border-radius:16px}
+    .hero h1{margin:0 0 6px;font-size:24px}
+    .hero p{margin:0 0 12px;color:var(--muted)}
+    .btn{background:linear-gradient(90deg,var(--accent-1),var(--accent-2));border:none;padding:10px 14px;border-radius:12px;color:#041022;font-weight:700;cursor:pointer;transition:transform var(--transition)}
+    .btn:hover{transform:translateY(-4px)}
+
+    .profile{background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent);padding:18px;border-radius:12px;display:flex;flex-direction:column;align-items:center;gap:12px}
+    .avatar{width:110px;height:110px;border-radius:12px;background:linear-gradient(180deg,#ffffff11,#ffffff08);display:grid;place-items:center;font-weight:700;font-size:22px}
+    .muted{color:var(--muted)}
+
+    main{margin-top:20px;display:grid;gap:var(--gap)}
+    section{background:var(--card);padding:18px;border-radius:12px}
+    h2{margin:0 0 12px;font-size:16px}
+
+    .skills{display:flex;flex-wrap:wrap;gap:10px}
+    .skill{background:var(--glass);padding:8px 12px;border-radius:10px;color:var(--muted);font-weight:600;transition:transform var(--transition)}
+    .skill:hover{transform:translateY(-6px)}
+
+    .projects-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:12px;border-radius:12px;transition:transform var(--transition),box-shadow var(--transition)}
+    .card:hover{transform:translateY(-8px);box-shadow:0 18px 40px rgba(2,6,20,0.6)}
+    .card img{width:100%;height:140px;object-fit:cover;border-radius:8px;margin-bottom:10px}
+    .card h3{margin:0 0 6px;font-size:15px}
+    .card p{margin:0;color:var(--muted);font-size:14px}
+
+    .two-col{display:grid;grid-template-columns:1fr 340px;gap:16px}
+    form{display:flex;flex-direction:column;gap:10px}
+    input,textarea{background:transparent;border:1px solid rgba(255,255,255,0.06);padding:10px;border-radius:10px;color:inherit}
+    input:focus,textarea:focus{border-color:rgba(124,92,255,0.4);box-shadow:0 6px 18px rgba(124,92,255,0.05)}
+
+    footer{text-align:center;color:var(--muted);margin-top:14px;font-size:13px}
+
+    @media (max-width:900px){.hero{grid-template-columns:1fr}.two-col{grid-template-columns:1fr}.projects-grid{grid-template-columns:repeat(2,1fr)}nav{display:none}}
+    @media (max-width:520px){.projects-grid{grid-template-columns:1fr}.logo{width:48px;height:48px}}
+
+    html{scroll-behavior:smooth}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <div class="logo">LS</div>
+        <div>
+          <div style="font-weight:800; font-size:28px">Lakamthoti Spandana</div>
+          <div class="muted" style="font-size:13px">Software Engineer • Frontend & Full‑Stack</div>
+          <div class="muted" style="font-size:13px">📧 Email: Spandana160604@gmail.com</div>
+          <div class="muted" style="font-size:13px">📞 Phone: 8125627040</div>
+        </div>
+      </div>
+        
+      </div>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="btn" href="https://drive.google.com/file/d/1dOK6fQPcWHwFZrNIZRgh75DkoL-4xbR8/view?usp=drivesdk" download style="margin-left:10px;">Download Resume</a>
+    </header>
+
+    <section class="hero">
+      <div>
+        <h1>Passionate Software Engineer building web apps & ML solutions</h1>
+        <p>Solid foundation in programming, web development, and AI. Hands-on experience in full‑stack development, data structures, and deploying ML models. I focus on creating scalable, user-centered solutions.</p>
+
+        <div style="display:flex;gap:10px;margin-top:12px">
+          <a class="btn" href="#projects">See projects</a>
+          <a class="btn" href="#contact" style="background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--muted);">Contact</a>
+        </div>
+      </div>
+
+      <aside class="profile">
+        
+        <div style="text-align:center">
+          <div style="font-weight:700">Spandana</div>
+          <div class="muted" style="font-size:13px">Sagi Rama Krishnam Raju Engineering College • B.Tech (CSE)</div>
+        </div>
+        <div style="display:flex;gap:8px">
+          <a class="skill" href="#contact" style="text-decoration:none">Hire me</a>
+          <a class="skill" href="https://github.com/Spandana1604" target="_blank" style="text-decoration:none">GitHub</a>
+        </div>
+      </aside>
+    </section>
+
+    <main>
+      <section id="about">
+        <h2>About</h2>
+        <p class="muted">Passionate and detail-oriented software engineer with a solid foundation in programming, web development, and AI. I aim to design scalable, innovative solutions that enhance user experience and drive impact.</p>
+
+      </section>
+
+      <section id="skills">
+        <h2>Skills</h2>
+        <div class="skills">
+          <span class="skill">Java</span>
+          <span class="skill">Python</span>
+          <span class="skill">C</span>
+          <span class="skill">JavaScript</span>
+          <span class="skill">HTML & CSS</span>
+          <span class="skill">SQL</span>
+          <span class="skill">Data Structures & Algorithms</span>
+          <span class="skill">MERN (React, Node)</span>
+          <span class="skill">Git & GitHub</span>
+        </div>
+      </section>
+
+      <section id="projects">
+        <h2>Projects</h2>
+        <div class="projects-grid">
+          <article class="card">
+            <h3>Mercari Price Suggestion</h3>
+            <p>ML model to predict product prices for the Mercari marketplace. Involved data cleaning, EDA, NLP preprocessing and regression modelling to improve prediction accuracy. (June 2024)</p>
+
+          </article>
+
+          <article class="card">
+            
+            <h3>Employee Attendance System</h3>
+            <p>Face-recognition based attendance system using OpenCV, dlib and face_recognition. Features encrypted credentials, PyQt5 GUI and Excel report export for accurate workforce tracking. (Apr 2025)</p>
+
+          </article>
+
+          <article class="card">
+            
+            <h3>Full‑Stack Web Apps</h3>
+            <p>Built responsive web applications during internships using the MERN stack: REST APIs, frontend React components and backend optimisations for performance and scalability. (May–Jul 2025)</p>
+
+          </article>
+        </div>
+      </section>
+
+      <section id="experience">
+        <h2>Internships & Experience</h2>
+        <div style="display:grid;gap:10px">
+          <div>
+            <strong>AIML‑DS Intern — Blackbuck Engineers</strong>
+            <div class="muted">May 2024 – Jul 2024</div>
+            <p class="muted">Worked on data preprocessing, model training and evaluation. Gained hands-on experience in Python, visualization and deploying ML models.</p>
+
+          </div>
+
+          <div>
+            <strong>Full Stack Web Developer Intern — SRKR Engineering College</strong>
+            <div class="muted">May 2025 – Jul 2025</div>
+            <p class="muted">Developed MERN applications, responsive UIs and integrated RESTful APIs, focusing on performance and maintainability.</p>
+
+          </div>
+        </div>
+      </section>
+
+      <section id="contact">
+        <h2>Contact</h2>
+        <div class="two-col">
+          <div>
+            <form onsubmit="event.preventDefault();window.location='mailto:Spandana160604@gmail.com?subject=Portfolio%20Inquiry'">
+              <input type="text" placeholder="Your name" required>
+              <input type="email" placeholder="Email" required>
+              <textarea rows="4" placeholder="Message" required></textarea>
+              <button class="btn" type="submit">Send message</button>
+            </form>
+          </div>
+
+          <aside style="padding:12px;border-radius:10px;background:var(--glass)">
+            <div><strong>Email</strong><div class="muted">Spandana160604@gmail.com</div></div>
+            <div style="margin-top:8px"><strong>Phone</strong><div class="muted">8125627040</div></div>
+            <div style="margin-top:8px"><strong>Location</strong><div class="muted">Bhimavaram, Andhra Pradesh, India</div></div>
+            <div style="margin-top:8px"><strong>GitHub</strong><div class="muted"><a href="https://github.com/Spandana1604" target="_blank" style="color:var(--accent-2);text-decoration:none">github.com/Spandana1604</a></div></div>
+          </aside>
+        </div>
+      </section>
+
+      <section id="certifications">
+        <h2>Certifications & Achievements</h2>
+        <ul class="muted">
+          <li>AI Foundation — Hexart.In (Jan 2024)</li>
+          <li>ML Connect Event Participation (Feb 2024)</li>
+          <li>AI‑ML Virtual Internship — Eduskills (Jul–Sep 2024)</li>
+          <li>Cisco: Introduction to Cybersecurity, Python, C (Dec 2023)</li>
+          <li>Won Consolation Prize — HackOverflow Hackathon (2024)</li>
+        </ul>
+      </section>
+
+    </main>
+
+    <footer>
+      Designed & built by Lakamthoti Spandana • © <span id="year"></span>
+    </footer>
+  </div>
+
+  <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>
